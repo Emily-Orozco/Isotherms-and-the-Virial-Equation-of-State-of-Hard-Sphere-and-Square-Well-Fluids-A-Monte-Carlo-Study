@@ -1,0 +1,2 @@
+# Isotherms-and-the-Virial-Equation-of-State-of-Hard-Sphere-and-Square-Well-Fluids-A-Monte-Carlo-Study
+This work presents a Monte Carlo NVT study (N=108) of hard-sphere and attractive square-well fluids. Using the Metropolis algorithm, radial distribution function, and virial equation, pressure-density isotherms and compressibility factors are analyzed. Simulation results are compared against second- and third-order virial expansions via regressions
